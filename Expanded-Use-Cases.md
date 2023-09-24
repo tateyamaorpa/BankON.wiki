@@ -3,7 +3,7 @@
 Name: Rifah Anjum
 ID: 2111328642
 
-## Use case name: Order a check Book.
+## Use case name: Order a check Book
 ## Actor: User
 ## Scenario:
 1. The user will login into their online bank account using their username
@@ -128,8 +128,10 @@ ID: 2014239042
 5. User submits the loan application.
 ## Extension: If the user wants to withdraw the loan application, they can do so
 by selecting a “Cancel Application” option
-## Preconditions: The user must be logged into their online banking account
-## Postconditions: The system acknowledges the submission and provides a
+## Preconditions: 
+The user must be logged into their online banking account
+## Postconditions: 
+The system acknowledges the submission and provides a
 confirmation message.
 # 6. CLOSING A BANK ACCOUNT
 
@@ -147,5 +149,6 @@ ID: 2014239042
 ## Preconditions:
 1. The user must be logged into their online bank account.
 2. The account to be closed should not have negative balances.
-## Postcondition: The system acknowledges the closure request and provides a
+## Postcondition: 
+The system acknowledges the closure request and provides a
 confirmation message.
