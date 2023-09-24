@@ -152,3 +152,91 @@ ID: 2014239042
 ## Postcondition: 
 The system acknowledges the closure request and provides a
 confirmation message.
+
+
+# 7. Account Activity Monitoring and Fraud Alerts
+
+Name: Nayeema Islam
+ID: 2031653642
+
+## Use Case Name: Real-time Account Activity Monitoring and Fraud Alerts
+## Actors:
+• User (Customer)
+• Banking System
+• Fraud Detection System
+## Description:
+• The user logs into their banking account using a mobile app or website.
+• The user navigates to the "Account Activity" or "Dashboard" section.
+• The user selects the specific account they want to monitor (e.g., checking,
+savings, credit).
+• The banking system retrieves and displays real-time account activity
+details, including transactions, balances, and recent activity.
+• The user has the option to enable real-time alerts for the selected account.
+• The user configures their alert preferences, such as transaction thresholds
+or notification methods.
+• The user confirms and saves their alert settings.
+• The banking system continuously monitors the account's transactions.
+• If a suspicious or potentially fraudulent transaction is detected:
+• The banking system sends an alert to the user via their chosen notification
+method (e.g., mobile app notification, email, SMS).
+• The user reviews the alert and decides whether to confirm or deny the
+suspicious activity.
+• If the user confirms suspicious activity, the banking system takes
+appropriate action, such as blocking the transaction and initiating an
+investigation.
+• The fraud detection system receives ongoing transaction data from the
+banking system for analysis.
+• The fraud detection system continuously analyzes transaction data and
+patterns to detect potential fraud.
+• If fraud is detected, the fraud detection system sends an alert to the
+banking system and the user.
+• The user can report fraudulent activity to the banking system.
+• The banking system may involve legal authorities if necessary and
+communicate the investigation's outcome to the user.
+• The user can continue using their accounts for normal transactions.
+## Preconditions:
+• The user must be authenticated and logged into their banking account.
+## Postconditions:
+• The user receives real-time account activity information and fraud alerts.
+• The banking system and fraud detection system respond to alerts
+appropriately.
+• Fraudulent activity is reported and investigated if necessary.
+# 8. Verify Customer Identity for Payment
+
+Name: Nayeema Islam
+ID: 2031653642
+
+## Use Case Name: Verify Customer Identity for Payment
+## Actors:
+Admin
+Customer
+## Description:
+• The admin logs into the admin portal or system.
+• The admin selects the "Verify Customer Identity" use case.
+• The admin enters the customer's identifying information (e.g., name,
+account number).
+• The system retrieves the customer's associated bank account details from
+the database.
+• The admin compares the customer's provided information with the bank
+account details:
+• If the information matches:
+• The admin confirms that the customer's identity is verified.
+• The customer is allowed to use the service without any issues.
+• If the information does not match:
+• The admin denies access to the service, suspecting an identity mismatch
+or potential fraud.
+• The admin may initiate further verification or investigation.
+• If the admin is unsure about the identity verification or encounters
+discrepancies, they may choose to:
+• Contact the customer directly for additional verification.
+• Flag the account for a manual review or investigation.
+## Preconditions:
+• The admin must have access to the customer's payment and account
+information.
+• The customer must be registered with the service and have an associated
+bank account.
+## Postconditions:
+• The admin confirms or denies the customer's identity.
+• Access to the service is granted or denied based on the verification
+outcome.
+• Suspected fraudulent activities are reported for further investigation.
