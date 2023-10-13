@@ -1,13 +1,13 @@
 # Meeting 1
 
-* Date/Location: 18-Aug-2023, Google meet
+Date/Location: 18-Aug-2023, Google meet
 
-* Attendees: Rafifa Binte Jahir (RJ), Tateyama Orpa (TO), Tasin Tayeba Khan (TK),
+Attendees: Rafifa Binte Jahir (RJ), Tateyama Orpa (TO), Tasin Tayeba Khan (TK),
 Nayeema Islam (NI), Rifah Anjum (RA)
 
-* Start Time: 10.00pm
+Start Time: 10.00pm
 
-* End Time: 10.50pm
+End Time: 10.50pm
 
 ## Decisions
 
@@ -24,13 +24,13 @@ Nayeema Islam (NI), Rifah Anjum (RA)
 ![meeting1](https://github.com/tateyamaorpa/BankON/assets/142839124/75851960-a5d2-44fa-8239-4deedb5b4e85)
 
 # Meeting 2
-* Date/Location: 5-Sep-2023, Google meet
+Date/Location: 5-Sep-2023, Google meet
 
-* Attendees: Rafifa Binte Jahir (RJ), Tateyama Orpa (TO), Tasin Tayeba Khan (TK), Nayeema Islam (NI), Rifah Anjum (RA)
+Attendees: Rafifa Binte Jahir (RJ), Tateyama Orpa (TO), Tasin Tayeba Khan (TK), Nayeema Islam (NI), Rifah Anjum (RA)
 
-* Start Time: 10.30pm
+Start Time: 10.30pm
 
-* End Time: 11.40pm
+End Time: 11.40pm
 
 ## Decisions
 
@@ -48,13 +48,13 @@ Nayeema Islam (NI), Rifah Anjum (RA)
 ![meeting2](https://github.com/tateyamaorpa/BankON/assets/142839124/97f3ecd0-3875-4012-a7cd-af421e1f6bb5)
 
 # Meeting 3
-* Date/Location: 19-Sep-2023, Google meet
+Date/Location: 19-Sep-2023, Google meet
 
-* Attendees: Rafifa Binte Jahir (RJ), Tateyama Orpa (TO), Tasin Tayeba Khan (TK), Nayeema Islam (NI), Rifah Anjum (RA)
+Attendees: Rafifa Binte Jahir (RJ), Tateyama Orpa (TO), Tasin Tayeba Khan (TK), Nayeema Islam (NI), Rifah Anjum (RA)
 
-* Start Time: 10.35pm
+Start Time: 10.35pm
 
-* End Time: 11.10pm
+End Time: 11.10pm
 
 ## Decisions
 
@@ -69,13 +69,13 @@ Nayeema Islam (NI), Rifah Anjum (RA)
 ![meeting3](https://github.com/tateyamaorpa/BankON/assets/142839124/324cc69c-7e7f-4a52-9a93-de8b626c5cbe)
 
 # Meeting 4
-* Date/Location: 05-Oct-2023, Google meet
+Date/Location: 05-Oct-2023, Google meet
 
-* Attendees: Rafifa Binte Jahir (RJ), Tateyama Orpa (TO), Tasin Tayeba Khan (TK), Nayeema Islam (NI), Rifah Anjum (RA)
+Attendees: Rafifa Binte Jahir (RJ), Tateyama Orpa (TO), Tasin Tayeba Khan (TK), Nayeema Islam (NI), Rifah Anjum (RA)
 
-* Start Time: 10.05pm
+Start Time: 10.05pm
 
-* End Time: 10.50pm
+End Time: 10.50pm
 
 ## Decisions
 
