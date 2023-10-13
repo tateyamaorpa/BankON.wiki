@@ -69,7 +69,7 @@ End Time: 11.10pm
 ![meeting3](https://github.com/tateyamaorpa/BankON/assets/142839124/324cc69c-7e7f-4a52-9a93-de8b626c5cbe)
 
 # Meeting 4
-Date/Location: 05-Oct-2023, Google meet
+Date/Location: 05-Oct-2023, Discord
 
 Attendees: Rafifa Binte Jahir (RJ), Tateyama Orpa (TO), Tasin Tayeba Khan (TK), Nayeema Islam (NI), Rifah Anjum (RA)
 
