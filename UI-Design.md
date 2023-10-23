@@ -9,3 +9,5 @@
 ![9](https://github.com/tateyamaorpa/BankON/assets/142839124/0635fb3a-4558-4a24-b50a-bf3e13d3bee0)
 ![10](https://github.com/tateyamaorpa/BankON/assets/142839124/35ec7fbe-e8a6-43f6-8628-866f0efdb7a1)
 ![11](https://github.com/tateyamaorpa/BankON/assets/142839124/ae58f089-b5d1-4ce2-93eb-98299d5653ec)
+![20231023_143214](https://github.com/tateyamaorpa/BankON/assets/110929163/3a3b6d48-4f75-480a-b7d1-91ae6519fed0)
+![20231023_143220](https://github.com/tateyamaorpa/BankON/assets/110929163/32ace28b-7e05-441d-8046-7fb947d9dc45)
