@@ -11,8 +11,9 @@ Link: https://www.youtube.com/watch?v=FrUQnR4GTpQ
 Source Code Documentation Example:
 
 Source code:
-![Screenshot (95)](https://github.com/tateyamaorpa/BankON/assets/142592547/b5512e90-4bde-4917-b866-59ea7c118ad6)
+![JSdoc](https://github.com/tateyamaorpa/BankON/assets/110929163/3ec55e90-fdf1-49e2-8991-ab40f8573d15)
 
 
 
-[Documentation-tool_-Javadoc (2).docx](https://github.com/tateyamaorpa/BankON/files/13038887/Documentation-tool_-Javadoc.2.docx)
+[Documentation-tool_-JSdoc.2.docx](https://github.com/tateyamaorpa/BankON/files/13111730/Documentation-tool_-JSdoc.2.docx)
+
