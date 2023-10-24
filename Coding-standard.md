@@ -10,7 +10,7 @@ Coding Standard: JAVASCRIPT
 •	Curly braces should be on the same line as the control statement, class, or method declaration.
 •	Line length should generally be limited to 80-120 characters.
 3. Comments:
-•	Use Jsdoc comments to document classes, methods, and fields.
+•	Use JSdoc comments to document classes, methods, and fields.
 •	Use inline comments to explain complex or non-obvious code sections.
 •	Avoid unnecessary comments that state the obvious.
 4. Class Structure:
