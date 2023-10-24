@@ -247,8 +247,10 @@ outcome.
 Name:Rafifa Binte Jahir 
 ID: 2014315042
 
-## Use case name: Bill Payment Application 
-## Actor: User
+## Use case name: 
+  Bill Payment Application 
+## Actor: 
+  User
 ## Description:
 1. User selects Bill Payment application.
 2. System presents Bill Payment application form.
@@ -257,9 +259,41 @@ ID: 2014315042
 5. User submits the Bill Payment application.
 ## Extension: 
  If the user wants to withdraw the Bill Payment application, they can do so by selecting a “Cancel Payment” option
+## Exception:
+*  No database connection
+*  System down
+*  Invalid account number/PIN
 ## Preconditions: 
 The user must be logged into their online banking account.
 ## Postconditions: 
-The system acknowledges the submission and provides a
-confirmation message.
+The system acknowledges the submission and provides a confirmation message.
+
+
+# 10. TRANSACTION HISTORY 
+
+Name:Rafifa Binte Jahir 
+ID: 2014315042
+
+## Use case name: 
+  Payment History  
+## Actor: 
+  User
+## Description:
+1. User selects “Check Payment History”.
+2. System processes Payment History request.
+3. System validates data, loads the account data from the database, and
+displays it on screen
+## Extension: 
+ If the user wants to go to the Home page, they can do so by selecting a “Home” option.
+## Exception: 
+ Stay on the same page if possible.
+## Preconditions: 
+* The user must be logged into their online banking account. 
+* Account under specific account number exists.
+## Postconditions: 
+* Successful- Display account information
+* Unsuccessful- Stay on the same page showing error message.
+
+
+
 
