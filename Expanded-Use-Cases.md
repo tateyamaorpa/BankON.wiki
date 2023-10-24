@@ -240,3 +240,26 @@ bank account.
 • Access to the service is granted or denied based on the verification
 outcome.
 • Suspected fraudulent activities are reported for further investigation.
+
+# 9. MAKE BILL PAYMENT 
+
+
+Name:Rafifa Binte Jahir 
+ID: 2014315042
+
+## Use case name: Bill Payment Application 
+## Actor: User
+## Description:
+1. User selects Bill Payment application.
+2. System presents Bill Payment application form.
+3. User fills out the form.
+4. System validates the data.
+5. User submits the Bill Payment application.
+## Extension: 
+ If the user wants to withdraw the Bill Payment application, they can do so by selecting a “Cancel Payment” option
+## Preconditions: 
+The user must be logged into their online banking account.
+## Postconditions: 
+The system acknowledges the submission and provides a
+confirmation message.
+
