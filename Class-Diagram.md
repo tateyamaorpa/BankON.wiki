@@ -1,1 +1,3 @@
-![Class_Diagram](https://github.com/tateyamaorpa/BankON/assets/142839124/a355f638-c3cc-4545-be8c-f7408187c736)
+
+![Screenshot 2023-10-29 131035](https://github.com/tateyamaorpa/BankON/assets/139807031/be4bca61-fef0-4187-9198-83fa108703f0)
+
