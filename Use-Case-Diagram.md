@@ -1,1 +1,1 @@
-![Use_case_diagram_2](https://github.com/tateyamaorpa/BankON/assets/142839124/40921844-bdac-4d06-8172-864aae6178f8)
+![Use case diagram](https://github.com/tateyamaorpa/BankON/assets/142931330/d4a27801-3afc-4f0a-ad75-ffcb1afee649)
